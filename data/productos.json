@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Acetaminofén 500 mg x 20 tab", "cat": "Analgésicos", "price": 6500, "rx": false, "icon": "💊" },
+  { "id": 2, "name": "Ibuprofeno 400 mg x 10 tab", "cat": "Analgésicos", "price": 7200, "rx": false, "icon": "💊" },
+  { "id": 3, "name": "Amoxicilina 500 mg x 12 cáps", "cat": "Antibióticos", "price": 14000, "rx": true, "icon": "💊" },
+  { "id": 4, "name": "Vitamina C 1 g x 10 efervescentes", "cat": "Vitaminas", "price": 9800, "rx": false, "icon": "🍊" },
+  { "id": 5, "name": "Multivitamínico x 30 tab", "cat": "Vitaminas", "price": 22000, "rx": false, "icon": "🍊" },
+  { "id": 6, "name": "Crema hidratante 200 ml", "cat": "Cuidado personal", "price": 18500, "rx": false, "icon": "🧴" },
+  { "id": 7, "name": "Protector solar FPS 50", "cat": "Cuidado personal", "price": 32000, "rx": false, "icon": "☀️" },
+  { "id": 8, "name": "Crema para la piel 30 g", "cat": "Dermatológicos", "price": 15500, "rx": false, "icon": "🧴" },
+  { "id": 9, "name": "Alcohol antiséptico 350 ml", "cat": "Primeros auxilios", "price": 5200, "rx": false, "icon": "🩹" },
+  { "id": 10, "name": "Gasas estériles x 10", "cat": "Primeros auxilios", "price": 4800, "rx": false, "icon": "🩹" }
+]

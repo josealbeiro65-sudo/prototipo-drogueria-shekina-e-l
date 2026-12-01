@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Droguería Shekina E-L: medicamentos, productos de cuidado personal y domicilios."
+    />
+    <title>Catálogo | Droguería Shekina E-L</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="wrap bar"><a class="brand" href="index.html"><img class="logo" src="img/logo-icono.svg" alt=""><span>Droguería Shekina E-L</span></a><button
+          class="menu-btn"
+          id="menuBtn"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Abrir menú"
+        >
+          ☰
+        </button>
+        <nav aria-label="Principal">
+          <ul id="menu" class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="wrap section">
+        <h1>Catálogo de productos</h1>
+        <p class="muted">
+          Los productos marcados con "Requiere fórmula médica" solo se entregan
+          con la fórmula vigente. Consulta disponibilidad al enviar tu pedido.
+        </p>
+        <div class="catalog">
+          <div>
+            <div class="filters">
+              <div class="field">
+                <label for="search">Buscar producto</label
+                ><input
+                  type="search"
+                  id="search"
+                  placeholder="Ej: vitamina C"
+                />
+              </div>
+              <div class="field">
+                <label for="filter">Categoría</label
+                ><select id="filter">
+                  <option value="">Todas</option>
+                </select>
+              </div>
+            </div>
+            <p id="count" class="muted" aria-live="polite"></p>
+            <div id="products" class="grid"></div>
+            <p id="empty" class="muted" hidden>
+              No encontramos productos con esa búsqueda.
+            </p>
+          </div>
+          <aside class="card cart" aria-labelledby="cartTitle">
+            <h2 id="cartTitle">Mi pedido</h2>
+            <ul id="cartList" class="cart-list"></ul>
+            <p id="cartEmpty" class="muted">Aún no has agregado productos.</p>
+            <p class="total">Total: <strong id="cartTotal">$0</strong></p>
+            <div class="field">
+              <label for="clientName">Tu nombre</label
+              ><input id="clientName" placeholder="Nombre completo" /><small
+                class="error"
+                id="nameError"
+                role="alert"
+              ></small>
+            </div>
+            <a
+              id="waBtn"
+              class="btn btn-primary btn-block"
+              href="#"
+              role="button"
+              >Enviar pedido por WhatsApp</a
+            >
+            <button
+              class="btn btn-outline btn-block"
+              id="clearBtn"
+              type="button"
+            >
+              Vaciar pedido
+            </button>
+          </aside>
+        </div>
+      </section>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap foot">
+        <div>
+          <strong>Droguería Shekina E-L</strong>
+          <p>Tu salud, nuestra prioridad.</p>
+        </div>
+        <div>
+          <strong>Horario</strong>
+          <p>
+            Lunes a sábado: 7:00 a. m. - 8:00 p. m.<br />Domingos y festivos:
+            8:00 a. m. - 2:00 p. m.
+          </p>
+        </div>
+        <div>
+          <strong>Contacto</strong>
+          <p>Tel.: 300 000 0000<br />Soacha, Cundinamarca</p>
+        </div>
+      </div>
+      <p class="copy">
+        © <span id="year"></span> Droguería Shekina E-L. Todos los derechos
+        reservados.
+      </p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/catalogo.js"></script>
+  </body>
+</html>
